@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhuvan Kumar Singh | Portfolio</title>
+<style>
+  :root{
+    --bg:#0f172a; --surface:#1e293b; --text:#e2e8f0; --muted:#94a3b8;
+    --accent:#6366f1; --accent2:#06b6d4; --border:#334155;
+  }
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f8fafc; --surface:#ffffff; --text:#0f172a; --muted:#475569; --border:#e2e8f0;}
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);backdrop-filter:blur(8px)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:1000px;margin:0 auto;flex-wrap:wrap;gap:8px}
+  .logo{font-weight:700;font-size:1.2rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  nav ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap}
+  nav ul a{color:var(--muted);font-size:.95rem;transition:color .2s}
+  nav ul a:hover{color:var(--accent2)}
+
+  .hero{padding:110px 0 90px;text-align:center}
+  .hero .tag{display:inline-block;padding:6px 16px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.85rem;margin-bottom:20px}
+  .hero h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.15;margin-bottom:16px}
+  .hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);max-width:600px;margin:0 auto 32px;font-size:1.1rem}
+  .btn{display:inline-block;padding:12px 28px;border-radius:10px;font-weight:600;margin:6px;transition:transform .2s,box-shadow .2s}
+  .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+  .btn.ghost{border:1px solid var(--border)}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(99,102,241,.3)}
+
+  section{padding:70px 0}
+  h2{font-size:2rem;margin-bottom:12px}
+  h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;margin-top:8px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .lead{color:var(--muted);margin:20px 0 0;max-width:720px}
+
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px;margin-top:28px;transition:transform .2s,border-color .2s}
+  .card:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .card h3{margin-bottom:6px}
+  .card .meta{color:var(--accent2);font-size:.9rem;margin-bottom:8px}
+  .card p{color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:28px}
+  .skill{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px 12px;text-align:center;font-weight:600;transition:all .2s}
+  .skill:hover{border-color:var(--accent);transform:translateY(-4px);color:var(--accent2)}
+
+  .contact-box{text-align:center}
+  .contact-box .btn{margin-top:20px}
+  footer{text-align:center;padding:28px 24px;color:var(--muted);border-top:1px solid var(--border);font-size:.9rem}
+
+  @media (max-width:600px){
+    nav{justify-content:center}
+    .hero{padding:70px 0 50px}
+    section{padding:50px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home" class="logo">Bhuvan Kumar Singh</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="container">
+      <span class="tag">Mathematics &amp; Computing Student</span>
+      <h1>Hi, I'm <span>Bhuvan Kumar Singh</span></h1>
+      <p>2nd year student at MITS Gwalior, passionate about coding, problem solving and building things for the web.</p>
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn ghost">Contact Me</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="lead">I am Bhuvan Kumar Singh, a second-year Mathematics and Computing student at MITS Gwalior. I enjoy combining mathematical thinking with programming to solve problems. I work with C++, Python and web technologies, and I am always eager to learn new things and build projects.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Madhav Institute of Technology &amp; Science (MITS), Gwalior</h3>
+        <div class="meta">B.Tech &middot; Mathematics and Computing &middot; 2nd Year</div>
+        <p>Studying core mathematics alongside computer science fundamentals, including programming and problem solving.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="skill">C++</div>
+        <div class="skill">Python</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>Basic Portfolio Website</h3>
+        <div class="meta">HTML &middot; CSS</div>
+        <p>A clean, responsive personal portfolio website built from scratch to showcase my education, skills and projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-box">
+      <h2 style="display:inline-block">Contact</h2>
+      <p class="lead" style="margin-left:auto;margin-right:auto">Want to collaborate or just say hello? Drop me an email.</p>
+      <a class="btn primary" href="mailto:bhuvankumarsingh42@gmail.com">bhuvankumarsingh42@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 Bhuvan Kumar Singh &middot; MITS Gwalior &middot; Mathematics and Computing</footer>
+
+</body>
+</html>
